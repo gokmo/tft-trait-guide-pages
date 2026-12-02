@@ -1,6 +1,41 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TFT Trait Guide</title>
-<style>body{max-width:680px;margin:0 auto;padding:32px 20px;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif}</style></head>
-<body><h1>TFT Trait Guide</h1><p><a href="privacy.html">Privacy policy</a><br><a href="terms.html">Terms of use</a></p></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFT Trait Guide</title>
+<style>
+body{max-width:860px;margin:0 auto;padding:32px 20px 48px;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;color:#2a2540}
+h2{font-size:1.15rem;margin-top:2rem}
+figure{margin:1.2rem 0}
+img{display:block;width:100%;height:auto;border-radius:10px}
+figcaption{font-size:.95rem;margin-top:.4rem}
+.legal{margin-top:2rem;font-size:.85rem;color:#57526c}
+</style>
+</head>
+<body>
+<h1>TFT Trait Guide</h1>
+<p>A free Twitch video overlay for the channel <a href="https://www.twitch.tv/gokmo_">gokmo_</a>. Viewers hover Teamfight Tactics traits to see what each one does, its bonuses and which champions have it. The cards use their own design.</p>
+
+<h2>What viewers see</h2>
+<figure>
+<img src="screenshot-1-hover-trait.png" alt="A card opened beside the trait list, with the active bonus highlighted" width="1024" height="768">
+<figcaption>1. Hovering a trait in the list inside the stream picture opens its card. The bonus the streamer has reached is highlighted.</figcaption>
+</figure>
+<figure>
+<img src="screenshot-2-current-tier.png" alt="The K/DA card with the reached star bonus highlighted" width="1024" height="768">
+<figcaption>2. Traits that count stars show the streamer's star total and the bonus it has reached.</figcaption>
+</figure>
+<figure>
+<img src="screenshot-3-trait-list.png" alt="The searchable list of all traits with one card open" width="1024" height="768">
+<figcaption>3. The Traits button opens a searchable list of every trait, which works without anything else running.</figcaption>
+</figure>
+
+<h2>How it works</h2>
+<p>Trait and champion names and icons come from Data Dragon. Descriptions are fixed text typed from the in-game tooltips. For the hover areas, a small program on the streamer's PC reads the OBS picture and sends only which traits are shown, their counts and positions, and which champions of shop-dependent traits have appeared. It does not read or change the game client or its files and calls no Riot API. It is for viewers and gives the player no information or advice. Viewers install nothing. No ads, payments or data collection.</p>
+
+<p><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a></p>
+
+<p class="legal">TFT Trait Guide isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</body>
 </html>
